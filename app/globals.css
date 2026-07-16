@@ -1,26 +1,41 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Tema oscuro fijo tipo terminal financiero.
+ * Paleta validada para daltonismo (ver CLAUDE.md § Tema visual).
+ * Usar SIEMPRE las clases semánticas (bg-surface, text-ink...), nunca hex.
+ */
+@theme {
+  /* superficies */
+  --color-page: #0d0d0d;
+  --color-surface: #1a1a19;
+  --color-surface-2: #232322;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  /* tinta */
+  --color-ink: #ffffff;
+  --color-ink-2: #c3c2b7;
+  --color-ink-muted: #898781;
+
+  /* líneas */
+  --color-hairline: #2c2c2a;
+  --color-baseline: #383835;
+
+  /* datos */
+  --color-series: #3987e5;
+  --color-up: #0ca30c;
+  --color-down: #e66767;
+  --color-warn: #fab219;
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
 }
