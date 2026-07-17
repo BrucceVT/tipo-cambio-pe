@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 
+export const dynamic = "force-static";
+
 /**
  * Solo desarrollo: reemplaza dev.db con ~90 días de historial sintético
  * (random walk cada 6 h) para poder probar el gráfico sin esperar al cron.

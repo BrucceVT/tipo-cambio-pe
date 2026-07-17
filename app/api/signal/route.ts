@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { getPairSeries, PairValidationError } from "@/lib/rateSeries";
 import { computeSignal } from "@/lib/signal";
 
+export const dynamic = "force-static";
+
 const SIGNAL_WINDOW = 24; // últimas 24 lecturas (~1 día a cadencia horaria)
 
 export async function GET(request: Request) {

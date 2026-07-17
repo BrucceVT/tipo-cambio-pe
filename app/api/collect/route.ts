@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/db";
 import { fetchUsdRates } from "@/lib/externalRate";
 
+export const dynamic = "force-static";
+
 export async function GET() {
   try {
     const rates = await fetchUsdRates();

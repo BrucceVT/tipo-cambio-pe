@@ -2,6 +2,8 @@ import { NextResponse } from "next/server";
 import { getBoard } from "@/lib/rateSeries";
 import { PairValidationError } from "@/lib/rateSeries";
 
+export const dynamic = "force-static";
+
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const quote = searchParams.get("quote") ?? "PEN";

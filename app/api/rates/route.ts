@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { getPairSeries, PairValidationError } from "@/lib/rateSeries";
 
+export const dynamic = "force-static";
+
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
   const base = searchParams.get("base") ?? "USD";

@@ -5,7 +5,9 @@
 App personal de tipo de cambio multi-moneda (por defecto USD→PEN): un cron
 recolecta tasas cada hora, el frontend grafica el historial y calcula señales
 de compra/venta. Spec completa: `proyecto-cambio-usd-pen.md` (leerla solo si
-se necesita contexto de producto, no para tareas de código).
+se necesita contexto de producto, no para tareas de código). Plan de evolución
+por fases con decisiones ya tomadas: `ROADMAP.md` (consultarlo antes de
+implementar features nuevas; no re-decidir lo que ya está decidido ahí).
 
 ## Regla nº 1 — ahorro de contexto
 
